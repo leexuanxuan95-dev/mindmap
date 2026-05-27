@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inkmind — Privacy Policy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:760px;margin:0 auto;padding:32px 22px;line-height:1.6;color:#1c1810;background:#faf5e8}
+  h1{font-size:34px;letter-spacing:-.01em}
+  h2{margin-top:32px;font-size:20px}
+  a{color:#f28c2e}
+  @media (prefers-color-scheme: dark){body{background:#11141c;color:#f4f0e6}a{color:#f7a558}}
+</style>
+</head>
+<body>
+<a href="index.html">← Home</a>
+<h1>Privacy Policy</h1>
+<p><em>Effective May 22, 2026</em></p>
+
+<p>Inkmind is built around one promise: your mind maps stay on your device, in your iCloud, or both — never in ours.</p>
+
+<h2>Data we collect</h2>
+<p>None. Inkmind does not collect, transmit, or process personal information on any server we operate, because we do not operate any.</p>
+
+<h2>Where your data lives</h2>
+<ul>
+  <li><strong>Locally on your iPhone or iPad</strong>, in a SwiftData store protected by <code>NSFileProtectionComplete</code>.</li>
+  <li>If you turn on iCloud sync (Settings → Sync), your maps are written to <strong>your own private CloudKit container</strong> (<code>iCloud.app.inkmind.ios</code>). Apple holds this data on your behalf with their end-to-end encryption policy. Inkmind has no access to it.</li>
+</ul>
+
+<h2>Apple Intelligence (AI features)</h2>
+<p>Inkmind's Expand, Summarize, Reorganize, and Generate-from-text features use Apple's on-device Foundation Models framework (<code>LanguageModelSession</code>). Your prompts and the model's responses never leave your device. Inkmind has no API key, no remote model, and makes no network requests for AI inference.</p>
+
+<h2>In-App Purchases</h2>
+<p>Subscriptions and the Lifetime purchase are handled entirely by Apple's StoreKit. Inkmind sees only the receipt status returned by the StoreKit framework — never your Apple ID, payment method, or billing address.</p>
+
+<h2>Network calls</h2>
+<p>Inkmind contacts the following Apple services as needed:</p>
+<ul>
+  <li>App Store (StoreKit) for receipt verification.</li>
+  <li>iCloud / CloudKit if you enable sync.</li>
+</ul>
+<p>It contacts no third party. There is no analytics, no crash reporter, no tracker. The binary links only Apple system frameworks, which you can verify with <code>otool -L</code> on the shipped <code>Inkmind.app</code>.</p>
+
+<h2>Children</h2>
+<p>Inkmind is rated 4+. No personal data is collected from anyone, including children.</p>
+
+<h2>Your rights</h2>
+<p>You can delete your local data at any time by deleting the app, and your iCloud data at any time from iCloud's data-management UI.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a> for any privacy question.</p>
+
+<p style="color:#6b5c46;font-size:13px;margin-top:48px">© 2026 Atrium.</p>
+</body>
+</html>
